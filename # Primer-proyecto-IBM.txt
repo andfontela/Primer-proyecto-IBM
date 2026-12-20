@@ -1,0 +1,4 @@
+# Primer-proyecto-IBM
+
+Este es mi primer repositorio creado para el curso de IBM.
+Aquí iré subiendo mis prácticas y proyectos de análisis de datos.
